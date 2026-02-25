@@ -136,13 +136,14 @@ Month
 
 This makes the dashboard dynamic and decision-friendly.
 
-📂 File Included
+ File Included
 
 eCommerce Store - Pivot Analysis.xlsx
+<img width="1581" height="956" alt="Screenshot 2026-02-25 220033" src="https://github.com/user-attachments/assets/33a804ce-41e9-4a98-9483-0f09499e7acd" />
 
-Dashboard Screenshot (Preview Image)
 
-🚀 Business Value
+
+Business Value
 
 This dashboard helps businesses to:
 
@@ -156,7 +157,7 @@ Focus on high-performing sales channels
 
 Make data-driven marketing decisions
 
-👩‍💻 Author
+Author
 
 Riya
 Data Analytics Enthusiast
